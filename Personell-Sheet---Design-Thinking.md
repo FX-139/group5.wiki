@@ -1,9 +1,9 @@
 # Bärbel Schäfer
 
 ## Background: 
-### * 12.08.1964
-### * verheiratet
-### * nicht sehr IT-kundig
+### 12.08.1964
+### verheiratet
+### nicht sehr IT-kundig
 
 ## Job Title / Role
 ### Personalreferentin
