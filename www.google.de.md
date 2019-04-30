@@ -1,4 +1,4 @@
-Test ohne Stern[test1](klappt das?)
+Test ohne Stern[test1](www.instagram.com)
 
 Test mit Stern 
-*[test2](klappt der?)
+*[test2](www.bing.de)
